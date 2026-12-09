@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "maglock.c"
+        "mqtt_app.c"
+        "wifi_manager.c"
+        "nvs_helpers.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_http_server
+        mqtt
+        driver
+        esp_driver_gpio
+        freertos
+        esp_event
+)
